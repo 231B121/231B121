@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Gourav+Ojha+%F0%9F%91%8B;Python+Developer+%7C+FastAPI+%26+Flask;AI+Agent+Engineer+%40+World+Trade+Factory;MERN+Stack+%26+Cloud-Native+Backend" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Gourav+Ojha+%F0%9F%91%8B;Software+Engineer+Intern+%40+Paytimate;Python+Developer+%7C+FastAPI+%26+Flask;AI+Agent+%26+Backend+Engineer" alt="Typing SVG" />
 
 <p align="center">
   <b>Computer Science Undergraduate (B.Tech '27) @ JUET Guna</b><br/>
@@ -24,10 +24,10 @@
 
 I am a Computer Science undergraduate specializing in backend architecture, AI-driven automation, and full-stack systems. My work centers on building scalable RESTful APIs with **FastAPI**, **Flask**, and **Node.js**, alongside deterministic AI agents with rigorous guardrails.
 
-- 🔭 **Currently:** Engineering autonomous AI agents at **World Trade Factory** (automated security audits, OSV.dev dependency tracking, and safe pull request generation).
-- 🧠 **Deepening:** High-throughput Python concurrency (`asyncio`), Dockerized AI execution sandboxes, and low-latency API architectures.
+- 🔭 **Currently:** Software Engineer Intern at **Paytimate Technologies** (engineering next-generation POS billing architectures, automated merchant CRM frameworks, and contactless QR payment ecosystems).
+- 🧠 **Deepening:** High-throughput Python concurrency (`asyncio`), distributed transactional systems, and low-latency API architectures.
 - 🧩 **Algorithmic Problem Solving:** 300+ problems solved across LeetCode with a strong grasp of Data Structures, Algorithms, OOPs, and DBMS.
-- ✉️ **Open to:** **Python Developer Internships** (Backend / SDE / AI-Agent Roles).
+- ✉️ **Open to:** Open Source Collaboration & Engineering Networking.
 
 ---
 
@@ -84,8 +84,14 @@ I am a Computer Science undergraduate specializing in backend architecture, AI-d
 
 ### ◈ Work Experience
 
+#### 💳 Software Engineer Intern — **Paytimate Technologies**
+*November 2026 – Present | Remote | POS Billing Architectures, Merchant CRM, QR Ecosystems, Python, REST APIs*
+- Engineering next-generation POS billing architectures and contactless QR payment frameworks for retail and hospitality sectors.
+- Developing automated merchant CRM workflows and scalable backend microservices.
+- Designing high-availability transactional REST APIs with strict data consistency and low latency.
+
 #### 🛡️ AI Agent Engineer — **World Trade Factory (SKXYWTF)**
-*September 2026 – Present | Node.js, LLM Gateway, Octokit, MongoDB, BullMQ, Redis, OSV.dev*
+*September 2026 – November 2026 | Node.js, LLM Gateway, Octokit, MongoDB, BullMQ, Redis, OSV.dev*
 - Engineered an automated **Repository Health Agent** across 15+ production repositories for continuous security auditing and OSV.dev dependency tracking.
 - Decoupled deterministic scoring from generative reasoning for 100% reproducible health scores with guided LLM explanations.
 - Implemented **fingerprint masking guardrails** to prevent token and private secret leakage into external LLM calls.
@@ -163,18 +169,19 @@ I am a Computer Science undergraduate specializing in backend architecture, AI-d
 ```yaml
 current_focus:
   learning:
+    - High-throughput POS billing architectures & distributed transactional systems
     - Advanced Python concurrency (asyncio, multiprocessing) & FastAPI internals
-    - High-throughput message brokers (BullMQ / Redis / Celery)
     - System Design (caching strategies, rate limiting, consistent hashing)
     - Deepening Dynamic Programming & Graph Theory patterns
 
   building:
+    - Contactless QR payment & merchant billing backends @ Paytimate
     - RepoX: Autonomous GitHub repository remediation agent
     - Network anomaly telemetry & packet analytics engine in Python
 
   open_to:
-    - Python Developer Internships (SDE / Backend / AI-Agent)
     - Open Source backend and developer tooling collaboration
+    - High-impact engineering discussions & tech initiatives
 ```
 
 ---
