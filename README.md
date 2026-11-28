@@ -155,13 +155,6 @@ I am a Computer Science undergraduate specializing in backend architecture, AI-d
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=231B121&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175"/>
 </div>
 
----
-
-### ◈ Contribution Snake Animation
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/231B121/231B121/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
 
 ---
 
